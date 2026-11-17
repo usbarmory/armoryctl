@@ -10,8 +10,8 @@
 //   http://ww1.microchip.com/downloads/en/DeviceDoc/ATECC608A-CryptoAuthentication-Device-Summary-Data-Sheet-DS40001977B.pdf
 //   https://github.com/usbarmory/usbarmory/wiki/I%C2%B2C-(Mk-II)
 
-// Package atecc608 supports communication with Microchip ATECC608A and
-// ATECC608B secure elements.
+// Package atecc608 supports communication with the Microchip ATECC608 family
+// of secure elements.
 package atecc608
 
 import (

@@ -73,7 +73,7 @@ Bluetooth module (ANNA-B112)
   ble update <firmware path>	# module firmware update
   ble name <device name>	# set device name
 
-Secure Element (ATECC608A/ATECC608B)
+Secure Element (ATECC608)
   atecc info			# read device information
   atecc self_test		# execute self test procedure
 
